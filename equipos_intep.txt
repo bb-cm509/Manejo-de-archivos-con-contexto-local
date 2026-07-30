@@ -1,0 +1,5 @@
+INT-001,PC,disponible
+INT-002,PC,en mantenimiento
+INT-003,Impresora,disponible
+INT-004,Router,disponible
+INT-005,Laptop,en mantenimiento
