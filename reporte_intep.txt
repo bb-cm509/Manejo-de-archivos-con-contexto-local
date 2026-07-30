@@ -1,0 +1,2 @@
+Equipos disponibles: 3
+Equipos en mantenimiento: 2
